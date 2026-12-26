@@ -1,2 +1,2 @@
 # chess-stats
-Pull chess.com stats and getting results
+Pull chess.com stats and analysing the stats
